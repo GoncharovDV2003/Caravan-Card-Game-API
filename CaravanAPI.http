@@ -1,0 +1,6 @@
+@CaravanAPI_HostAddress = http://localhost:5217
+
+GET {{CaravanAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
